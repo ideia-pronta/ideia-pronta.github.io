@@ -27,7 +27,7 @@ window.IDEIAS = [
    ]
   ],
   "img": "",
-  "views": 911
+  "views": 983
  },
  {
   "n": 13,
@@ -62,7 +62,7 @@ window.IDEIAS = [
    ]
   ],
   "img": "",
-  "views": 96
+  "views": 195
  },
  {
   "n": 12,
@@ -92,7 +92,7 @@ window.IDEIAS = [
    ]
   ],
   "img": "img/ideia12.webp",
-  "views": 741
+  "views": 837
  },
  {
   "n": 11,
@@ -117,7 +117,7 @@ window.IDEIAS = [
    ]
   ],
   "img": "img/ideia11.webp",
-  "views": 300
+  "views": 326
  },
  {
   "n": 10,
@@ -146,7 +146,7 @@ window.IDEIAS = [
    ]
   ],
   "img": "img/ideia10.webp",
-  "views": 119
+  "views": 121
  },
  {
   "n": 9,
@@ -236,7 +236,7 @@ window.IDEIAS = [
    ]
   ],
   "img": "img/ideia07.webp",
-  "views": 1395
+  "views": 1417
  },
  {
   "n": 6,
@@ -386,7 +386,7 @@ window.IDEIAS = [
    ]
   ],
   "img": "img/ideia02.webp",
-  "views": 0
+  "views": 1240
  },
  {
   "n": 1,
@@ -430,6 +430,6 @@ window.IDEIAS = [
    ]
   ],
   "img": "img/ideia01.webp",
-  "views": 0
+  "views": 204
  }
 ];
