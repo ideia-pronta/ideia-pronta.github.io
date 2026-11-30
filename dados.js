@@ -27,7 +27,7 @@ window.IDEIAS = [
    ]
   ],
   "img": "",
-  "views": 983
+  "views": 993
  },
  {
   "n": 13,
@@ -62,7 +62,7 @@ window.IDEIAS = [
    ]
   ],
   "img": "",
-  "views": 195
+  "views": 220
  },
  {
   "n": 12,
@@ -92,7 +92,7 @@ window.IDEIAS = [
    ]
   ],
   "img": "img/ideia12.webp",
-  "views": 837
+  "views": 840
  },
  {
   "n": 11,
@@ -117,7 +117,7 @@ window.IDEIAS = [
    ]
   ],
   "img": "img/ideia11.webp",
-  "views": 326
+  "views": 327
  },
  {
   "n": 10,
@@ -273,7 +273,7 @@ window.IDEIAS = [
   "n": 5,
   "titulo": "Setup gamer gastando pouco",
   "sub": "suporte com gavetas + mousepad 90 x 40 + fita LED, por menos de R$ 200",
-  "video": "https://youtube.com/shorts/wQTEwy985Fo",
+  "video": "https://youtube.com/shorts/UGQe-n4s4dI",
   "tags": [
    "setup",
    "gamer",
@@ -303,7 +303,7 @@ window.IDEIAS = [
    ]
   ],
   "img": "",
-  "views": 99
+  "views": 0
  },
  {
   "n": 4,
@@ -334,7 +334,7 @@ window.IDEIAS = [
    ]
   ],
   "img": "img/ideia04.webp",
-  "views": 0
+  "views": 128
  },
  {
   "n": 3,
@@ -362,7 +362,7 @@ window.IDEIAS = [
    ]
   ],
   "img": "img/ideia03.webp",
-  "views": 0
+  "views": 1097
  },
  {
   "n": 2,
@@ -386,7 +386,7 @@ window.IDEIAS = [
    ]
   ],
   "img": "img/ideia02.webp",
-  "views": 1240
+  "views": 1238
  },
  {
   "n": 1,
@@ -430,6 +430,6 @@ window.IDEIAS = [
    ]
   ],
   "img": "img/ideia01.webp",
-  "views": 204
+  "views": 309
  }
 ];
